@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("assets/fondo.jpg"); /* tu imagen */
+    background-size: cover;        /* cubre toda la pantalla */
+    background-position: center;   /* centrada */
+    background-repeat: no-repeat;  /* no repetir */
+    background-attachment: fixed;  /* no se mueve al hacer scroll */
+    font-family: "Arial", sans-serif;
+}
+
+/* El canvas del juego */
+canvas {
+    display: block;
+    margin: 0 auto;
+    background: transparent; /* importante, para que NO tape el fondo */
+}
